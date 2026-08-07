@@ -1,6 +1,6 @@
 # 👋 Hello World 
 
-My name is Nicole Guido and I'm an developer from Brazil! 
+My name is Nicole Guido and I'm a developer from Brazil! 
 
 I graduated in Systems Analysis and Development and I have a postgraduate degree in Software Engineering.
 
