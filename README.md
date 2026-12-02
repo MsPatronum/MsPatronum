@@ -2,39 +2,14 @@
 
 <img src="assets/banner.svg" alt="Nicole Guido — Full Stack Developer, Systems Analyst and Educator" width="100%"/>
 
-**Building software with purpose. Connecting technology and education.**
+<img src="assets/about.svg" alt="About me: Full Stack Developer, Systems Analyst and Educator in Brazil. Degree in Systems Analysis and Development and postgraduate degree in Software Engineering. Web applications, APIs, integrations, databases, automation, programming education, machine learning and AI agents." width="100%"/>
+
+<img src="assets/tech-stack.svg" alt="Tech stack: Python, Django, PHP, Laravel, Java, Spring, Go, JavaScript, TypeScript, Vue, React, Nuxt, Tailwind, Dart, Flutter, PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Docker, Nginx, Linux, Git and CI/CD." width="100%"/>
+
+<img src="assets/interests.svg" alt="Areas of interest: Software engineering, full stack development, API architecture, DevOps, data and automation, SQL, ETL, integrations, education, machine learning and intelligent agents." width="100%"/>
+
+<img src="assets/connect.svg" alt="Build with curiosity. Learn continuously. Share what you know." width="100%"/>
 
 [LinkedIn](https://linkedin.com/in/nicoleguido) · [Instagram](https://instagram.com/nicky_eg)
-
-</div>
-
----
-
-## 01 / About me
-
-I'm a Full Stack Developer, Systems Analyst and Educator based in Brazil. I hold a degree in Systems Analysis and Development and a postgraduate degree in Software Engineering.
-
-- Building web applications, APIs and integrations.
-- Working with databases, data engineering and automation.
-- Teaching programming, machine learning and technology.
-- Exploring AI agents and software architecture.
-
-## 02 / Tech stack
-
-<img src="assets/tech-stack.svg" alt="Technology stack: Python, Django, PHP, Laravel, Java, Spring, Go, JavaScript, TypeScript, Vue, React, Nuxt, Tailwind, Flutter, Dart, PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Docker, Nginx, Linux and Git" width="100%"/>
-
-## 03 / Areas of interest
-
-| Software engineering | Data & automation | Education & AI |
-| :--- | :--- | :--- |
-| Full stack development | SQL & databases | Machine learning |
-| API architecture | ETL & integrations | Programming education |
-| DevOps & CI/CD | Workflow automation | Intelligent agents |
-
----
-
-<div align="center">
-
-<sub>Build with curiosity. Learn continuously. Share what you know.</sub>
 
 </div>
