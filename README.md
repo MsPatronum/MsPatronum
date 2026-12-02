@@ -10,6 +10,6 @@
 
 <img src="assets/connect.svg" alt="Build with curiosity. Learn continuously. Share what you know." width="100%"/>
 
-[LinkedIn](https://linkedin.com/in/nicoleguido) · [Instagram](https://instagram.com/nicky_eg)
+<a href="https://linkedin.com/in/nicoleguido"><img src="assets/linkedin.svg" width="48%" alt="LinkedIn — Professional profile"/></a> <a href="https://instagram.com/nicky_eg"><img src="assets/instagram.svg" width="48%" alt="Instagram — Social profile"/></a>
 
 </div>
