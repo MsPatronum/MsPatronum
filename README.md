@@ -6,7 +6,10 @@
 
 <img src="assets/tech-stack.svg" alt="Tech stack: Python, Django, PHP, Laravel, Java, Spring, Go, JavaScript, TypeScript, Vue, React, Nuxt, Tailwind, Dart, Flutter, PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Docker, Nginx, Linux, Git and CI/CD." width="100%"/>
 
-<img src="assets/interests.svg" alt="Areas of interest: Software engineering, full stack development, API architecture, DevOps, data and automation, SQL, ETL, integrations, education, machine learning and intelligent agents." width="100%"/>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/interests-mobile.svg"/>
+  <img src="assets/interests.svg" alt="Areas of interest: Software engineering, full stack development, API architecture, DevOps, data and automation, SQL, ETL, integrations, education, machine learning and intelligent agents." width="100%"/>
+</picture>
 
 <img src="assets/connect.svg" alt="Build with curiosity. Learn continuously. Share what you know." width="100%"/>
 
