@@ -51,6 +51,12 @@ I'm a Full Stack Developer, Systems Analyst and Educator based in Brazil. I hold
 
 </div>
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/MsPatronum/MsPatronum/output/snake.svg" alt="Animated contribution snake" width="100%"/>
+
+</div>
+
 ---
 
 <div align="center">
