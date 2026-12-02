@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Nicole Guido — Full Stack Developer</title><desc id="desc">Minimal dark technology banner with lavender accents</desc>
+<defs><linearGradient id="bg"><stop stop-color="#101019"/><stop offset="1" stop-color="#241936"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a78bfa" stroke-opacity=".08"/></pattern></defs>
+<rect width="1200" height="300" rx="20" fill="url(#bg)"/><rect width="1200" height="300" rx="20" fill="url(#grid)"/>
+<g fill="none" stroke="#b69af7" stroke-width="2" opacity=".4"><circle cx="1050" cy="150" r="92"/><circle cx="1050" cy="150" r="65"/><path d="M950 150h200M1050 50v200M985 85l130 130M985 215l130-130"/></g>
+<g font-family="monospace"><text x="64" y="65" font-size="17" letter-spacing="4" fill="#c4b5fd">HELLO, WORLD / 01</text><text x="60" y="145" font-size="65" font-weight="bold" fill="#faf5ff">Nicole Guido</text><text x="64" y="190" font-size="23" fill="#d8b4fe">Full Stack Developer · Systems Analyst · Educator</text><text x="64" y="250" font-size="17" fill="#a8a2b8">BUILD  /  LEARN  /  SHARE</text></g><path d="M64 211h100" stroke="#a78bfa" stroke-width="3"/>
+</svg>
